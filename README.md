@@ -89,4 +89,4 @@ The SetToFlag node expands `gadget` into 12 flag fields (`gadget_A` to `gadget_L
 After these three nodes, both datasets have the same unit of analysis (one record per customer), so they can be merged on `customer_id` in the next practical.
 
 ## Author
-**Your Name** — Your course, Your institution
+Jitu Turia
