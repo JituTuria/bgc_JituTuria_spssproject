@@ -1,4 +1,4 @@
-# Telco X: Defining the Unit of Analysis in IBM SPSS Modeler (Practical 5)
+# Telco X: Defining the Unit of Analysis in IBM SPSS Modeler.
 
 ## Project Overview
 A telecommunications firm (Telco X) keeps customer details in one file and gadget purchases in another. Before the two can be merged, the customer file must contain one record per customer, and the purchase (transactional) file must be reshaped to one record per customer. This practical builds that preparation as an **IBM SPSS Modeler** stream using the **Distinct**, **Aggregate** and **SetToFlag** nodes.
@@ -15,7 +15,7 @@ telco_x_practical5_unit_of_analysis/
 │   ├── telco_x_customer_data.csv       # customer attributes (31,781 rows, 12 columns)
 │   └── telco_x_products.csv            # gadget purchases (150,211 rows)
 ├── stream/
-│   └── Practical5.str                  # IBM SPSS Modeler stream file
+│   └── UnitOfAnalysis.str                  # IBM SPSS Modeler stream file
 ├── screenshots/
 │   ├── 01_stream_canvas.png
 │   ├── 02_customers_before_distinct.png
@@ -80,7 +80,7 @@ The SetToFlag node expands `gadget` into 12 flag fields (`gadget_A` to `gadget_L
 - 1,179 customers have no purchases, so a later merge should use a partial outer join that keeps the customer side.
 
 ## How to Reproduce
-1. Open IBM SPSS Modeler and load `stream/Practical5.str`.
+1. Open IBM SPSS Modeler and load `stream/UnitOfAnalysis.str`.
 2. Update the file paths in the two `Var. File` nodes to point to your local `data/` folder (comma delimiter, "Read field names from file", and "Line delimiter is newline character" ticked).
 3. Run each `Table` node and compare with the files in `output/`.
 4. Optional: run `python scripts/reproduce_outputs.py` (needs `pandas`) to regenerate the expected outputs.
